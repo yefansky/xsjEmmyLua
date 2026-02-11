@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\Code\Classic\DevEnv\EmmyLua\CMakeFiles\41bcd9ccda7e6a31a0f1fc3e1740f7eb\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA9D4EC6-8EF4-36EF-9581-44E10EBF80AB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

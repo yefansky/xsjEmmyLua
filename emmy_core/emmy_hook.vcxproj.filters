@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\api\lua_api.cpp">
+      <Filter>api</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\api\lua_api_loader.cpp">
+      <Filter>api</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\dllmain.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_core.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_debugger.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_facade.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_facade.hook.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_helper_lib.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook_state.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\pipeline_client_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\pipeline_server_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\socket_client_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\socket_server_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\stack.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\transporter.cpp" />
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\emmy_hook.cpp">
+      <Filter>hook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\emmy_hook.windows.cpp">
+      <Filter>hook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\htable.cpp">
+      <Filter>hook\libpe</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\libpe.cpp">
+      <Filter>hook\libpe</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\llist.cpp">
+      <Filter>hook\libpe</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\Shared\shme.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\api\lua_api.h">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\api\lua_api_loader.h">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_core.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_debugger.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\emmy_facade.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook_state.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\pipeline_client_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\pipeline_server_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\socket_client_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\proto\socket_server_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\transporter.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\types.h" />
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\emmy_hook.h">
+      <Filter>hook</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\htable.h">
+      <Filter>hook\libpe</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\libpe.h">
+      <Filter>hook\libpe</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\hook\libpe\llist.h">
+      <Filter>hook\libpe</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\Shared\shme.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\Code\Classic\DevEnv\EmmyLua\emmy_core\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1558E54D-8CE5-32CC-B1FA-955FD83FFE11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E45C88C8-77F3-3C39-9A52-7E60CFE4C877}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="api">
+      <UniqueIdentifier>{39F1C0E5-7DBD-36E9-817F-95D217DE0483}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hook">
+      <UniqueIdentifier>{5C815915-8D3A-32B2-B578-E8D5B7C10CF3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hook\libpe">
+      <UniqueIdentifier>{D6526876-04BE-3AC7-A6A4-89E33E5E14AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto">
+      <UniqueIdentifier>{E66D4DD0-DA4E-3FE0-9966-EF8D6BF6BFB1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="emmy_core.cpp" />
+    <ClCompile Include="emmy_debugger.cpp" />
+    <ClCompile Include="emmy_facade.cpp" />
+    <ClCompile Include="emmy_facade.hook.cpp" />
+    <ClCompile Include="emmy_helper_lib.cpp" />
+    <ClCompile Include="hook_state.cpp" />
+    <ClCompile Include="proto\pipeline_client_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\pipeline_server_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\socket_client_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="proto\socket_server_transporter.cpp">
+      <Filter>proto</Filter>
+    </ClCompile>
+    <ClCompile Include="stack.cpp" />
+    <ClCompile Include="transporter.cpp" />
+    <ClCompile Include="api\lua_api.cpp">
+      <Filter>api</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="emmy_core.h" />
+    <ClInclude Include="emmy_debugger.h" />
+    <ClInclude Include="emmy_facade.h" />
+    <ClInclude Include="hook_state.h" />
+    <ClInclude Include="proto\pipeline_client_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\pipeline_server_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\socket_client_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="proto\socket_server_transporter.h">
+      <Filter>proto</Filter>
+    </ClInclude>
+    <ClInclude Include="transporter.h" />
+    <ClInclude Include="types.h" />
+    <ClInclude Include="..\..\Include\emmy_interface.h" />
+    <ClInclude Include="api\lua_api_loader.h">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="api\lua_api.h">
+      <Filter>api</Filter>
+    </ClInclude>
+    <ClInclude Include="coding.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="api">
+      <UniqueIdentifier>{39F1C0E5-7DBD-36E9-817F-95D217DE0483}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="proto">
+      <UniqueIdentifier>{E66D4DD0-DA4E-3FE0-9966-EF8D6BF6BFB1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

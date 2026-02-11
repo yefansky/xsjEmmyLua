@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\dllmain.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\decode.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\itab.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\syn-att.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\syn-intel.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\syn.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\udis86.c">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\alloc.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\barrier.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\caller.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\install.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\reloc.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\LocalHook\uninstall.c">
+      <Filter>DriverShared\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Rtl\error.c">
+      <Filter>DriverShared\Rtl</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Rtl\string.c">
+      <Filter>DriverShared\Rtl</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\LocalHook\acl.c">
+      <Filter>EasyHookDll\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\LocalHook\debug.cpp">
+      <Filter>EasyHookDll\LocalHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\RemoteHook\driver.cpp">
+      <Filter>EasyHookDll\RemoteHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\RemoteHook\entry.cpp">
+      <Filter>EasyHookDll\RemoteHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\RemoteHook\service.c">
+      <Filter>EasyHookDll\RemoteHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\RemoteHook\stealth.c">
+      <Filter>EasyHookDll\RemoteHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\RemoteHook\thread.c">
+      <Filter>EasyHookDll\RemoteHook</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\Rtl\file.c">
+      <Filter>EasyHookDll\Rtl</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\Rtl\memory.c">
+      <Filter>EasyHookDll\Rtl</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\decode.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\extern.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\itab.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\syn.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\types.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\libudis86\udint.h">
+      <Filter>DriverShared\Disassembler\libudis86</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\Disassembler\udis86.h">
+      <Filter>DriverShared\Disassembler</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\DriverShared.h">
+      <Filter>DriverShared</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\rtl.h">
+      <Filter>DriverShared</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\easyhook.h">
+      <Filter>EasyHookDll</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\ntstatus.h">
+      <Filter>EasyHookDll</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\resource.h">
+      <Filter>EasyHookDll</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\stdafx.h">
+      <Filter>EasyHookDll</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\DriverShared\ASM\HookSpecific_x64.asm">
+      <Filter>DriverShared\ASM</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="E:\Code\Classic\DevEnv\EmmyLua\third-party\EasyHook\EasyHookDll\AUX_ULIB.H">
+      <Filter>EasyHookDll</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="DriverShared">
+      <UniqueIdentifier>{ADAEFB6D-009A-38D1-97A1-FAF6A9CE41E4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverShared\ASM">
+      <UniqueIdentifier>{5A3373FE-9A23-3E08-9931-3CC45BC0300B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverShared\Disassembler">
+      <UniqueIdentifier>{59010F9E-DF24-333E-BC5F-BBAC2AB676F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverShared\Disassembler\libudis86">
+      <UniqueIdentifier>{A4B60B1C-9898-30C5-8C25-EE0493411679}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverShared\LocalHook">
+      <UniqueIdentifier>{6E2C9FB8-6925-3E36-9E0E-45D6CA4E1258}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DriverShared\Rtl">
+      <UniqueIdentifier>{BCE453EB-237C-3A72-A325-7D38DC8DB4A4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EasyHookDll">
+      <UniqueIdentifier>{41C80273-8F25-379B-BD85-079CFF8A4B02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EasyHookDll\LocalHook">
+      <UniqueIdentifier>{F97C53A9-12BB-3247-9588-7922B5CDB198}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EasyHookDll\RemoteHook">
+      <UniqueIdentifier>{E767B036-2676-31AB-BB96-C70B3C81B61C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EasyHookDll\Rtl">
+      <UniqueIdentifier>{05F4618B-5819-31F9-9CA7-379B0DF43F93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E45C88C8-77F3-3C39-9A52-7E60CFE4C877}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
